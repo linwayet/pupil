@@ -1,422 +1,1297 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alice 單字本｜Day 4｜環境與自然</title>
+<title>中壢高中單字本 Unit 3-3 暖色視覺友善單字卡與整合短文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--acc:#2E7D32;--acc-l:#E8F5E9;--acc-m:#81C784;--red:#C62828;--red-bg:#FFEBEE;--txt:#1a1a1a;--sub:#555;--bg:#F9FBF9;}
-*{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'BIZ UDPGothic','Noto Sans TC',sans-serif;background:var(--bg);color:var(--txt);font-size:17px;line-height:1.75;}
-header{background:linear-gradient(135deg,var(--acc) 0%,#388E3C 100%);color:#fff;padding:28px 20px 22px;text-align:center;}
-header h1{font-size:1.75rem;letter-spacing:1px;}
-header p{margin-top:6px;font-size:.95rem;opacity:.9;}
-.badge-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px;}
-.badge{background:rgba(255,255,255,.2);border-radius:20px;padding:4px 14px;font-size:.85rem;}
-.container{max-width:860px;margin:0 auto;padding:20px 14px 60px;}
-.sec-title{font-size:1.25rem;font-weight:700;border-left:6px solid var(--acc);padding-left:12px;margin:32px 0 16px;color:var(--acc);}
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'BIZ UDPGothic', sans-serif;
+    background-color: #FFF8F0;
+    color: #1A0F00;
+    font-size: 22px;
+    line-height: 1.85;
+    margin: 0;
+    padding: 28px 16px 72px 16px;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .hero {
+    text-align: center;
+    background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 50%, #FCE4EC 100%);
+    border: 4px solid #E65100;
+    border-radius: 20px;
+    padding: 28px 22px;
+    margin-bottom: 32px;
+    box-shadow: 0 6px 18px rgba(230, 81, 0, 0.14);
+  }
+  .hero h1 {
+    margin: 0 0 12px 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #C0392B;
+    line-height: 1.3;
+  }
+  .hero p {
+    margin: 0 0 20px 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1565C0;
+  }
+  .nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+  .nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 10px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #FFFFFF;
+  }
+  .btn-vocab { background-color: #2E7D32; }
+  .btn-story { background-color: #6A1B9A; }
 
-/* focus box */
-.focus-box{background:#fff;border-radius:12px;border:2px solid var(--acc-m);padding:16px 20px;margin-bottom:24px;}
-.focus-box h3{color:var(--acc);font-size:1rem;margin-bottom:10px;}
-.focus-box ol{padding-left:20px;color:#444;font-size:.94rem;}
-.focus-box li{margin-bottom:6px;}
+  .sec-banner {
+    border-radius: 16px;
+    padding: 16px 22px;
+    color: #FFFFFF;
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin: 36px 0 24px 0;
+  }
+  .banner-green { background-color: #1B5E20; }
+  .banner-purple { background-color: #4A148C; }
 
-/* vocab card */
-.vc{background:#fff;border-radius:14px;border:2px solid var(--acc-m);box-shadow:0 2px 8px rgba(0,0,0,.07);margin-bottom:22px;overflow:hidden;}
-.vc.un{border-color:var(--red);}
-.vh{display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap;background:var(--acc-l);padding:14px 18px 10px;}
-.vc.un .vh{background:var(--red-bg);}
-.vm{flex:1;min-width:200px;}
-.we{font-size:1.45rem;font-weight:700;color:var(--acc);}
-.vc.un .we{color:var(--red);}
-.wk{font-size:1rem;color:#888;margin:2px 0;}
-.wp{display:inline-block;background:var(--acc);color:#fff;border-radius:6px;padding:1px 9px;font-size:.78rem;}
-.vc.un .wp{background:var(--red);}
-.wz{font-size:1.1rem;font-weight:700;margin-top:4px;}
-.dot{font-size:1.3rem;margin-top:4px;min-width:26px;text-align:center;}
-.vb{padding:14px 18px;}
-.tagrow{display:flex;align-items:flex-start;gap:8px;margin:5px 0;flex-wrap:wrap;}
-.tagrow b{display:inline-block;border-radius:5px;padding:1px 8px;font-size:.75rem;font-weight:700;white-space:nowrap;min-width:56px;text-align:center;}
-b.deriv{background:#E3F2FD;color:#0D47A1;}
-b.root{background:#F3E5F5;color:#6A1B9A;}
-b.phrase{background:#E8F5E9;color:#1B5E20;}
-b.idiom{background:#FFF8E1;color:#F57F17;}
-b.confuse{background:#FCE4EC;color:#880E4F;}
-.ex{margin-top:10px;list-style:none;padding:0;}
-.ex li{border-left:3px solid var(--acc-m);margin-bottom:8px;padding:6px 10px;background:#f7f7f7;border-radius:0 8px 8px 0;}
-.vc.un .ex li{border-left-color:#EF9A9A;}
-.en{font-weight:700;color:#333;}
-.zh{color:var(--sub);font-size:.92rem;margin-top:2px;}
+  .vocab-card {
+    border: 3px solid #E6A89C;
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+  .vocab-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 2px dashed rgba(26, 15, 0, 0.16);
+  }
+  .num-tag {
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+  .word-main {
+    font-size: 1.85rem;
+    font-weight: 700;
+  }
+  .kk-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1565C0;
+    background-color: #E3F2FD;
+    padding: 2px 10px;
+    border-radius: 8px;
+  }
+  .pos-cn {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1A0F00;
+  }
+  .deriv-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .deriv-badge {
+    background-color: #FEF0E7;
+    color: #E65100;
+    border: 2px solid #FFAB91;
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .deriv-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #2E7D32;
+  }
+  .ex-block {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 16px 18px;
+    border: 1px solid rgba(26, 15, 0, 0.12);
+  }
+  .ex-line {
+    margin-bottom: 14px;
+  }
+  .ex-line:last-child {
+    margin-bottom: 0;
+  }
+  .ex-en {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0D47A1;
+    margin-bottom: 4px;
+  }
+  .ex-zh {
+    font-size: 1.2rem;
+    color: #1A0F00;
+  }
 
-/* summary table */
-details.tbl{border:2px solid var(--acc-m);border-radius:12px;overflow:hidden;margin-bottom:24px;}
-details.tbl summary{display:flex;align-items:center;justify-content:space-between;padding:13px 18px;cursor:pointer;background:var(--acc-l);font-weight:700;color:var(--acc);font-size:1rem;list-style:none;user-select:none;}
-details.tbl summary::-webkit-details-marker{display:none;}
-.tarrow{font-size:1.2rem;transition:transform .25s;display:inline-block;}
-details.tbl[open] .tarrow{transform:rotate(180deg);}
-details.tbl table{width:100%;border-collapse:collapse;font-size:.88rem;}
-details.tbl th{background:var(--acc-l);color:var(--acc);padding:8px 12px;text-align:left;border-bottom:1px solid #ccc;}
-details.tbl td{padding:8px 12px;border-bottom:1px solid #eee;}
-details.tbl tr:last-child td{border-bottom:none;}
-
-/* grammar */
-.gc{background:#fff;border-radius:12px;border-left:6px solid var(--acc);padding:16px 20px;margin-bottom:18px;box-shadow:0 1px 6px rgba(0,0,0,.06);}
-.glabel{font-size:.8rem;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;}
-.gtitle{font-size:1.1rem;font-weight:700;margin-bottom:8px;}
-.gbody{color:#444;font-size:.97rem;}
-.gbody b{color:var(--acc);}
-.pattern{background:var(--acc-l);border-radius:8px;padding:10px 14px;margin:10px 0;font-family:monospace;font-size:.95rem;}
-.gex{margin:8px 0;padding-left:12px;border-left:3px solid var(--acc-m);}
-.gex .en{font-weight:700;}
-.gex .zh{color:var(--sub);font-size:.9rem;}
-
-/* reading */
-.rbox{background:#fff;border-radius:14px;border:2px solid var(--acc-m);padding:22px 22px 18px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:24px;}
-.rmeta{display:flex;gap:10px;flex-wrap:wrap;font-size:.82rem;color:#888;margin-bottom:12px;}
-.rmeta span{background:var(--acc-l);border-radius:12px;padding:2px 10px;color:var(--acc);font-weight:700;}
-.rtext{line-height:1.9;font-size:1rem;color:#333;}
-.rtext .hl{font-weight:700;color:var(--acc);}
-.rq{background:#f9f9f9;border-radius:10px;padding:14px 16px;margin-top:12px;}
-.rq .qn{font-weight:700;color:var(--acc);margin-right:6px;}
-.rchoices{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin-top:8px;padding-left:18px;font-size:.91rem;color:#444;}
-details.rqa{margin-top:10px;}
-details.rqa summary{cursor:pointer;color:var(--acc);font-weight:700;font-size:.9rem;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;background:var(--acc-l);border-radius:8px;}
-details.rqa summary::-webkit-details-marker{display:none;}
-.rarrow{transition:transform .25s;display:inline-block;}
-details.rqa[open] .rarrow{transform:rotate(90deg);}
-.rans{padding:10px 14px;background:var(--acc-l);border-radius:8px;margin-top:6px;font-size:.93rem;}
-.rans strong{color:#1B5E20;}
-
-/* quiz */
-.qwrap{background:#fff;border-radius:14px;border:2px solid var(--acc-m);overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);}
-.qq{padding:14px 20px 10px;border-bottom:1px solid #eee;font-size:.97rem;}
-.qq:last-of-type{border-bottom:none;}
-.qnum{font-weight:700;color:var(--acc);margin-right:6px;}
-.qch{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;margin-top:6px;padding-left:20px;font-size:.92rem;color:#444;}
-details.qrev{border-top:2px solid var(--acc);}
-details.qrev summary{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;cursor:pointer;background:var(--acc-l);font-weight:700;color:var(--acc);font-size:1rem;list-style:none;user-select:none;}
-details.qrev summary::-webkit-details-marker{display:none;}
-.qarrow{font-size:1.2rem;transition:transform .25s;display:inline-block;}
-details.qrev[open] .qarrow{transform:rotate(180deg);}
-.rbody{padding:18px 20px;}
-.arow{display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border-radius:8px;background:#f4f4f4;margin-bottom:8px;}
-.anum{font-weight:700;color:var(--acc);min-width:28px;}
-.akey{font-weight:700;color:#1B5E20;min-width:28px;}
-.aex{color:#444;font-size:.9rem;}
-footer{text-align:center;padding:24px 10px;color:#aaa;font-size:.82rem;border-top:1px solid #eee;margin-top:40px;}
+  .story-box {
+    background-color: #FFFDF9;
+    border: 3px solid #CE93D8;
+    border-radius: 18px;
+    padding: 26px 24px;
+    box-shadow: 0 6px 16px rgba(74, 20, 140, 0.08);
+  }
+  .story-heading {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #6A1B9A;
+    margin: 0 0 14px 0;
+  }
+  .story-p {
+    font-size: 1.3rem;
+    line-height: 1.9;
+    margin: 0 0 18px 0;
+  }
+  .story-p strong {
+    color: #C0392B;
+  }
+  .divider {
+    border: 0;
+    border-top: 2px dashed #CE93D8;
+    margin: 24px 0;
+  }
+  .top-link-wrap {
+    text-align: center;
+    margin-top: 36px;
+  }
+  .top-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+    padding: 12px 28px;
+    background-color: #4A3728;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
 </style>
 </head>
-<body>
-<header>
-  <h1>🌿 Alice 單字本 · Day 4</h1>
-  <p>環境與自然 · Environment &amp; Nature</p>
-  <div class="badge-row">
-    <span class="badge">📅 第4天</span>
-    <span class="badge">📖 10個單字</span>
-    <span class="badge">🔴 不熟悉×3 ＋ 🟢 同等級×7</span>
-    <span class="badge">✏️ 3個文法重點</span>
-    <span class="badge">📄 閱讀＋3題</span>
-  </div>
-</header>
-
-<div class="container">
-
-<div class="sec-title">📋 Day 4 學習重點</div>
-<div class="focus-box">
-  <h3>📌 本日三大目標（對應 Alice 的考試弱點）</h3>
-  <ol>
-    <li><b>環境主題關鍵字</b>：scarce / contaminate / habitat — 學測與段考閱讀的常見字</li>
-    <li><b>分詞構句化簡</b>（段考 Q34 關係詞錯誤）：會用 V-ing 和 pp 化簡關係子句</li>
-    <li><b>因果連接詞精準運用</b>：due to / owing to / as a result — 學測文意選填高頻考點</li>
-  </ol>
-</div>
-
-<div class="sec-title">📚 Part 1｜單字學習</div>
-
-<!-- 1 scarce 🔴 -->
-<div class="vc un">
-  <div class="vh"><div class="vm"><div class="we">scarce</div><div class="wk">[skɛrs]</div><span class="wp">adj.</span><div class="wz">稀少的；缺乏的</div></div><div class="dot">🔴</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>scarcely (adv.) 幾乎不、僅僅｜scarcity (n.) 稀少；缺乏</span></div>
-    <div class="tagrow"><b class="confuse">容易混淆</b><span>rare 強調「罕見珍貴」；scarce 強調「數量供應不足」</span></div>
-    <div class="tagrow"><b class="phrase">片語</b><span>make oneself scarce 悄悄離開｜scarce resources 匱乏的資源</span></div>
-    <ul class="ex">
-      <li><div class="en">Clean water is becoming <b>scarce</b> in many parts of the world.</div><div class="zh">乾淨的水在全球許多地方正逐漸稀缺。</div></li>
-      <li><div class="en">Jobs were <b>scarce</b> during the economic downturn, and many people struggled to find work.</div><div class="zh">經濟衰退期間工作機會稀少，許多人難以找到工作。</div></li>
-      <li><div class="en">Due to the drought, food supplies grew <b>scarce</b> and prices rose sharply.</div><div class="zh">由於乾旱，食物供應越來越匱乏，價格也急劇上升。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 2 contaminate 🔴 -->
-<div class="vc un">
-  <div class="vh"><div class="vm"><div class="we">contaminate</div><div class="wk">[kənˈtæmɪˌnet]</div><span class="wp">v.</span><div class="wz">污染；使受到污染</div></div><div class="dot">🔴</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>contamination (n.) 污染｜contaminated (adj.) 受污染的｜contaminant (n.) 污染物</span></div>
-    <div class="tagrow"><b class="confuse">容易混淆</b><span>pollute 泛指空氣/水/土地污染；contaminate 強調有害物質「滲入」純淨物質</span></div>
-    <ul class="ex">
-      <li><div class="en">Factory waste had <b>contaminated</b> the river, killing thousands of fish.</div><div class="zh">工廠廢棄物污染了河流，導致數千條魚死亡。</div></li>
-      <li><div class="en">The soil near the old mine was <b>contaminated</b> with heavy metals.</div><div class="zh">舊礦場附近的土壤受到重金屬污染。</div></li>
-      <li><div class="en">Scientists warned that the chemical spill could <b>contaminate</b> the groundwater supply.</div><div class="zh">科學家警告，化學品洩漏可能污染地下水供應。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 3 habitat 🔴 -->
-<div class="vc un">
-  <div class="vh"><div class="vm"><div class="we">habitat</div><div class="wk">[ˈhæbɪˌtæt]</div><span class="wp">n.</span><div class="wz">棲息地；自然環境</div></div><div class="dot">🔴</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>habitation (n.) 居住地｜inhabit (v.) 居住於｜inhabitant (n.) 居民；棲居者</span></div>
-    <div class="tagrow"><b class="root">字根</b><span>habit- (居住、持有) → inhabit 居住｜habit 習慣｜cohabit 同居</span></div>
-    <div class="tagrow"><b class="phrase">片語</b><span>natural habitat 自然棲息地｜loss of habitat 棲息地喪失｜destroy habitats 破壞棲息地</span></div>
-    <ul class="ex">
-      <li><div class="en">Deforestation has destroyed the <b>habitat</b> of many rare birds.</div><div class="zh">濫伐森林摧毀了許多稀有鳥類的棲息地。</div></li>
-      <li><div class="en">The panda's natural <b>habitat</b> is limited to a few mountain ranges in China.</div><div class="zh">貓熊的天然棲息地僅限於中國幾處山脈。</div></li>
-      <li><div class="en">Protecting the <b>habitats</b> of endangered species is essential for biodiversity.</div><div class="zh">保護瀕危物種的棲息地對維護生物多樣性至關重要。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 4 resource 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">resource</div><div class="wk">[rɪˈsors]</div><span class="wp">n.</span><div class="wz">資源；資產</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>resourceful (adj.) 足智多謀的｜natural resources 天然資源</span></div>
-    <div class="tagrow"><b class="phrase">片語</b><span>natural resources 天然資源｜human resources 人力資源｜limited resources 有限資源</span></div>
-    <ul class="ex">
-      <li><div class="en">We must use our natural <b>resources</b> wisely to protect the environment.</div><div class="zh">我們必須明智地使用天然資源以保護環境。</div></li>
-      <li><div class="en">The country's greatest <b>resource</b> is its talented and educated workforce.</div><div class="zh">這個國家最大的資源是其有才華且受過良好教育的勞動力。</div></li>
-      <li><div class="en">Schools in rural areas often lack the <b>resources</b> needed to provide quality education.</div><div class="zh">農村地區的學校通常缺乏提供高品質教育所需的資源。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 5 climate 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">climate</div><div class="wk">[ˈklaɪmɪt]</div><span class="wp">n.</span><div class="wz">氣候；（社會）氛圍</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>climatic (adj.) 氣候的｜climate change 氣候變化</span></div>
-    <div class="tagrow"><b class="confuse">容易混淆</b><span>climate 指長期氣候規律（數年以上）；weather 指每日天氣狀況</span></div>
-    <ul class="ex">
-      <li><div class="en">Taiwan has a tropical <b>climate</b> with hot, humid summers and mild winters.</div><div class="zh">台灣的氣候屬熱帶型，夏季炎熱潮濕，冬季溫和。</div></li>
-      <li><div class="en"><b>Climate</b> change is causing more frequent and severe storms around the world.</div><div class="zh">氣候變化正在導致全球更頻繁、更嚴重的暴風雨。</div></li>
-      <li><div class="en">The economic <b>climate</b> affects people's spending habits and confidence.</div><div class="zh">經濟氛圍影響人們的消費習慣和信心。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 6 species 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">species</div><div class="wk">[ˈspiʃɪz]</div><span class="wp">n.</span><div class="wz">物種（單複數同形）</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="phrase">片語</b><span>endangered species 瀕危物種｜invasive species 入侵物種｜native species 原生物種</span></div>
-    <div class="tagrow"><b class="confuse">容易混淆</b><span>species 指生物「種」（a species / two species 單複同形）；breed 指人工培育品種</span></div>
-    <ul class="ex">
-      <li><div class="en">Over one million <b>species</b> are at risk of extinction due to habitat loss.</div><div class="zh">由於棲息地喪失，超過一百萬個物種面臨滅絕的風險。</div></li>
-      <li><div class="en">This <b>species</b> of frog is found only in the rainforests of South America.</div><div class="zh">這種青蛙只在南美洲的熱帶雨林中才能找到。</div></li>
-      <li><div class="en">Scientists discovered a new <b>species</b> of insect deep in the Amazon jungle.</div><div class="zh">科學家在亞馬遜叢林深處發現了一種新的昆蟲物種。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 7 landscape 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">landscape</div><div class="wk">[ˈlændˌskep]</div><span class="wp">n. / v.</span><div class="wz">（自然）景觀；地貌（v. 美化景觀）</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="phrase">片語</b><span>the political landscape 政治格局｜urban landscape 城市景觀｜barren landscape 荒涼地貌</span></div>
-    <ul class="ex">
-      <li><div class="en">The <b>landscape</b> of the Scottish Highlands is breathtakingly beautiful.</div><div class="zh">蘇格蘭高地的景觀令人歎為觀止。</div></li>
-      <li><div class="en">The industrial revolution permanently changed the <b>landscape</b> of Britain.</div><div class="zh">工業革命永遠改變了英國的面貌。</div></li>
-      <li><div class="en">Mining activities have completely altered the <b>landscape</b> around the town.</div><div class="zh">採礦活動已徹底改變了該鎮周邊的地貌。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 8 absorb 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">absorb</div><div class="wk">[əbˈsɔrb]</div><span class="wp">v.</span><div class="wz">吸收；融入；全神貫注</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>absorption (n.) 吸收｜absorbent (adj.) 能吸收的</span></div>
-    <div class="tagrow"><b class="phrase">片語</b><span>be absorbed in 全神貫注於｜absorb carbon dioxide 吸收二氧化碳</span></div>
-    <ul class="ex">
-      <li><div class="en">Trees <b>absorb</b> carbon dioxide from the atmosphere and help reduce global warming.</div><div class="zh">樹木從大氣中吸收二氧化碳，有助於減少全球暖化。</div></li>
-      <li><div class="en">She was so <b>absorbed</b> in her book that she didn't hear the phone ring.</div><div class="zh">她全神貫注於書本，完全沒聽到電話響。</div></li>
-      <li><div class="en">The sponge can <b>absorb</b> a large amount of water relative to its size.</div><div class="zh">海綿能吸收相對於其體積而言大量的水分。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 9 sustain 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">sustain</div><div class="wk">[səˈsten]</div><span class="wp">v.</span><div class="wz">維持；支撐；使持續</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>sustainable (adj.) 永續的｜sustainability (n.) 永續性｜unsustainable (adj.) 不可持續的</span></div>
-    <div class="tagrow"><b class="phrase">片語</b><span>sustainable development 永續發展｜sustain life 維持生命｜a sustainable lifestyle 永續生活方式</span></div>
-    <ul class="ex">
-      <li><div class="en">The rainforest <b>sustains</b> millions of plant and animal species.</div><div class="zh">熱帶雨林養育著數百萬種植物和動物物種。</div></li>
-      <li><div class="en">We need to adopt <b>sustainable</b> farming methods to protect the soil for future generations.</div><div class="zh">我們需要採用永續農業方式，為後代子孫保護土壤。</div></li>
-      <li><div class="en">The athlete could not <b>sustain</b> her speed for the entire marathon.</div><div class="zh">那位運動員無法在整場馬拉松中維持她的速度。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- 10 adapt 🟢 -->
-<div class="vc">
-  <div class="vh"><div class="vm"><div class="we">adapt</div><div class="wk">[əˈdæpt]</div><span class="wp">v.</span><div class="wz">適應；改編</div></div><div class="dot">🟢</div></div>
-  <div class="vb">
-    <div class="tagrow"><b class="deriv">衍生詞</b><span>adaptation (n.) 適應；改編作品｜adaptable (adj.) 適應性強的</span></div>
-    <div class="tagrow"><b class="confuse">容易混淆</b><span>adapt to 「適應環境」（主動改變自身）；adopt 「採用、收養」（接受他方的事物）</span></div>
-    <div class="tagrow"><b class="phrase">片語</b><span>adapt to changes 適應變化｜adapted from 改編自</span></div>
-    <ul class="ex">
-      <li><div class="en">Animals must <b>adapt</b> to their environment in order to survive.</div><div class="zh">動物必須適應環境才能生存。</div></li>
-      <li><div class="en">The film was <b>adapted</b> from a best-selling novel by the same author.</div><div class="zh">這部電影改編自同一位作者的暢銷小說。</div></li>
-      <li><div class="en">It took her several months to <b>adapt</b> to life in a new country.</div><div class="zh">她花了幾個月才適應在新國家的生活。</div></li>
-    </ul>
-  </div>
-</div>
-
-<!-- Summary Table -->
-<details class="tbl">
-  <summary><span>📋 Day 4 單字衍生詞速查表（點擊展開）</span><span class="tarrow">⌄</span></summary>
-  <table>
-    <tr><th>單字</th><th>衍生詞</th><th>字根</th></tr>
-    <tr><td><b>scarce</b></td><td>scarcely, scarcity</td><td>—</td></tr>
-    <tr><td><b>contaminate</b></td><td>contamination, contaminated, contaminant</td><td>—</td></tr>
-    <tr><td><b>habitat</b></td><td>habitation, inhabit, inhabitant</td><td>habit- 居住</td></tr>
-    <tr><td><b>resource</b></td><td>resourceful, natural resources</td><td>—</td></tr>
-    <tr><td><b>climate</b></td><td>climatic, climate change</td><td>—</td></tr>
-    <tr><td><b>species</b></td><td>（單複數同形）endangered species</td><td>—</td></tr>
-    <tr><td><b>landscape</b></td><td>urban/barren/political landscape</td><td>—</td></tr>
-    <tr><td><b>absorb</b></td><td>absorption, absorbent</td><td>—</td></tr>
-    <tr><td><b>sustain</b></td><td>sustainable, sustainability, unsustainable</td><td>—</td></tr>
-    <tr><td><b>adapt</b></td><td>adaptation, adaptable</td><td>—</td></tr>
-  </table>
-</details>
-
-<!-- ══ GRAMMAR ══ -->
-<div class="sec-title">✏️ Part 2｜文法加強 3 大重點</div>
-
-<div class="gc">
-  <div class="glabel">文法重點 1 ｜ 段考 Q34 — 關係子句化簡（分詞構句）</div>
-  <div class="gtitle">關係子句可用現在分詞（V-ing）或過去分詞（pp）化簡</div>
-  <div class="gbody">
-    <p>當關係子句動詞為<b>主動</b>時，化為 <b>V-ing</b>；若為<b>被動</b>，則化為 <b>pp</b>。化簡後句子更簡潔，學測閱讀也常見。</p>
-    <div class="pattern">
-      The river [that flows through the city] → The river <b>flowing through the city</b>（主動 → V-ing）<br>
-      The lake [that was polluted by factories] → The lake <b>polluted by factories</b>（被動 → pp）
+<body id="top">
+<div class="wrap">
+  <header class="hero">
+    <h1>中壢高中單字本 Unit 3-3</h1>
+    <p>全 46 個單字｜KK 音標・衍生詞／慣用語・雙例句中譯・全字彙整合短文</p>
+    <div class="nav-pills">
+      <a href="#vocab-section" class="nav-btn btn-vocab">前往 46 個單字卡片</a>
+      <a href="#story-section" class="nav-btn btn-story">前往全字彙整合短文</a>
     </div>
-    <div class="gex"><div class="en">The animals <b>living in</b> the wetlands depend on clean water to <b>sustain</b> their lives.</div><div class="zh">住在溼地的動物依賴乾淨的水源維持生命。（主動 → living）</div></div>
-    <div class="gex"><div class="en">The forest <b>damaged by</b> the wildfire took decades to recover.</div><div class="zh">被山火破壞的森林花了數十年才恢復。（被動 → damaged）</div></div>
-    <div class="gex"><div class="en">Scientists studied the soil samples <b>collected from</b> the <b>contaminated</b> area.</div><div class="zh">科學家研究了從污染區域收集的土壤樣本。（被動 → collected）</div></div>
+  </header>
+
+  <section id="vocab-section">
+    <h2 class="sec-banner banner-green">一、46 個單字精選卡片（每字 2 組英中例句）</h2>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#01</span>
+          <span class="word-main" style="color:#C0392B;">passenger</span>
+          <span class="kk-text">[ˈpæsɪndʒɚ]</span>
+          <span class="pos-cn">n. 乘客</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">pass [pæs] (v. 經過、通過)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Every passenger on the morning train checked their ticket before boarding.</div>
+            <div class="ex-zh">早班列車上的每位乘客在上車前都確認了車票。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The pilot welcomed more than two hundred passengers aboard the international flight.</div>
+            <div class="ex-zh">機長歡迎兩百多名乘客登上這班國際航班。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#02</span>
+          <span class="word-main" style="color:#1565C0;">peer</span>
+          <span class="kk-text">[pɪr]</span>
+          <span class="pos-cn">n. 同儕、同等地位的人</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">peer group（同儕團體）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Teenagers often look to their peers for advice on clothes and music.</div>
+            <div class="ex-zh">青少年常向同儕尋求服裝與音樂方面的建議。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. She earned deep respect among her peers after publishing the groundbreaking study.</div>
+            <div class="ex-zh">她在發表這項開創性研究後，贏得了同儕的高度敬重。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#03</span>
+          <span class="word-main" style="color:#2E7D32;">philosopher</span>
+          <span class="kk-text">[fəˈlɑsəfɚ]</span>
+          <span class="pos-cn">n. 哲學家</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">philosophy [fəˈlɑsəfɪ] (n. 哲學)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The ancient philosopher asked citizens to examine what makes a good life.</div>
+            <div class="ex-zh">這位古代哲學家請公民思考什麼才是美好的生活。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. In her essay, she quoted a famous philosopher to support her argument about justice.</div>
+            <div class="ex-zh">她在文章中引用一位知名哲學家的話，來支持她關於正義的論點。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#04</span>
+          <span class="word-main" style="color:#E65100;">photographer</span>
+          <span class="kk-text">[fəˈtɑɡrəfɚ]</span>
+          <span class="pos-cn">n. 攝影師</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">photograph [ˈfotəˌɡræf] (n. 照片；v. 拍照)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The wildlife photographer waited quietly by the river for three hours.</div>
+            <div class="ex-zh">這位野生動物攝影師在河邊安靜等了三個小時。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. A wedding photographer captured genuine smiles throughout the celebration.</div>
+            <div class="ex-zh">婚禮攝影師在整場慶祝活動中捕捉到真摯的笑容。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#05</span>
+          <span class="word-main" style="color:#6A1B9A;">physician</span>
+          <span class="kk-text">[fɪˈzɪʃən]</span>
+          <span class="pos-cn">n. 內科醫師、醫生</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">physical [ˈfɪzɪkl] (adj. 身體的、物理的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Your family physician can recommend a safe exercise routine for your heart.</div>
+            <div class="ex-zh">你的家庭醫師可以為你的心臟建議一套安全的運動方式。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The physician listened carefully to the patient before ordering any blood tests.</div>
+            <div class="ex-zh">這位醫師在安排任何血液檢查前，都仔細傾聽病人的敘述。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#06</span>
+          <span class="word-main" style="color:#C0392B;">physicist</span>
+          <span class="kk-text">[ˈfɪzɪsɪst]</span>
+          <span class="pos-cn">n. 物理學家</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">physics [ˈfɪzɪks] (n. 物理學)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The physicist spent years studying how light behaves inside glass fibers.</div>
+            <div class="ex-zh">這位物理學家花了多年研究光線在玻璃纖維中的表現。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Young physicists gathered at the conference to share new ideas on energy.</div>
+            <div class="ex-zh">年輕的物理學家齊聚研討會，分享關於能源的新想法。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#07</span>
+          <span class="word-main" style="color:#1565C0;">pilot</span>
+          <span class="kk-text">[ˈpaɪlət]</span>
+          <span class="pos-cn">n. 飛行員</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">co-pilot（副駕駛）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The experienced pilot guided the plane safely through heavy rain clouds.</div>
+            <div class="ex-zh">經驗豐富的飛行員引導飛機安全穿過厚重的雨雲。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Becoming a commercial pilot requires thousands of hours of flight training.</div>
+            <div class="ex-zh">成為民航飛行員需要數千小時的飛行訓練。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#08</span>
+          <span class="word-main" style="color:#2E7D32;">pioneer</span>
+          <span class="kk-text">[ˌpaɪəˈnɪr]</span>
+          <span class="pos-cn">n. 先驅、開拓者</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">pioneering [ˌpaɪəˈnɪrɪŋ] (adj. 開創性的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. She is widely regarded as a pioneer in renewable battery technology.</div>
+            <div class="ex-zh">她被廣泛視為再生電池技術領域的先驅。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Early pioneers crossed harsh mountains to build new towns in the valley.</div>
+            <div class="ex-zh">早期的開拓者翻越險峻山脈，在山谷中建立新市鎮。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#09</span>
+          <span class="word-main" style="color:#E65100;">plumber</span>
+          <span class="kk-text">[ˈplʌmɚ]</span>
+          <span class="pos-cn">n. 水管工</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">plumbing [ˈplʌmɪŋ] (n. 管線系統、水管工程)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. We called a plumber right away when a pipe leaked under the kitchen sink.</div>
+            <div class="ex-zh">廚房水槽下方水管漏水時，我們立刻請了水管工來修理。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The plumber replaced the worn valve and checked the water pressure.</div>
+            <div class="ex-zh">水管工更換了磨損的閥門，並檢查了水壓。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#10</span>
+          <span class="word-main" style="color:#6A1B9A;">producer</span>
+          <span class="kk-text">[prəˈdusɚ]</span>
+          <span class="pos-cn">n. 製作人、生產者</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">produce [prəˈdus] (v. 生產、製作)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The music producer helped the young band shape their first album.</div>
+            <div class="ex-zh">這位音樂製作人協助年輕樂團打磨出他們的第一張專輯。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Taiwan is a major producer of high-precision semiconductor components.</div>
+            <div class="ex-zh">台灣是高精密半導體零組件的重要生產者。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#11</span>
+          <span class="word-main" style="color:#C0392B;">profession</span>
+          <span class="kk-text">[prəˈfɛʃən]</span>
+          <span class="pos-cn">n. 職業、專業</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">profess [prəˈfɛs] (v. 宣稱、聲稱)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Teaching is a rewarding profession that shapes future generations.</div>
+            <div class="ex-zh">教職是一份能塑造下一代、極具成就感的職業。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. She chose architecture as her profession because she loves combining art and math.</div>
+            <div class="ex-zh">她選擇建築作為職業，因為她喜歡把藝術與數學結合。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#12</span>
+          <span class="word-main" style="color:#1565C0;">professional</span>
+          <span class="kk-text">[prəˈfɛʃənl]</span>
+          <span class="pos-cn">adj. 專業的；n. 專業人員</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">professionally [prəˈfɛʃənlɪ] (adv. 專業地)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Always seek professional advice before signing a long-term contract.</div>
+            <div class="ex-zh">簽署長期合約前，務必尋求專業建議。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The design team works like true professionals even under tight deadlines.</div>
+            <div class="ex-zh">即使在緊迫的截稿期限下，這個設計團隊仍像真正的專業人士般運作。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#13</span>
+          <span class="word-main" style="color:#2E7D32;">professor</span>
+          <span class="kk-text">[prəˈfɛsɚ]</span>
+          <span class="pos-cn">n. 教授</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">professorship [prəˈfɛsɚˌʃɪp] (n. 教授職位)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The history professor encouraged students to read primary letters from the past.</div>
+            <div class="ex-zh">這位歷史教授鼓勵學生閱讀過去的第一手書信。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. After office hours, several students stayed to ask the professor about research topics.</div>
+            <div class="ex-zh">辦公時間結束後，幾位學生留下來向教授請教研究題目。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#14</span>
+          <span class="word-main" style="color:#E65100;">psychologist</span>
+          <span class="kk-text">[saɪˈkɑlədʒɪst]</span>
+          <span class="pos-cn">n. 心理學家</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">psychology [saɪˈkɑlədʒɪ] (n. 心理學)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. A school psychologist helps students manage exam stress and build confidence.</div>
+            <div class="ex-zh">學校心理學家協助學生調適考試壓力並建立自信。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The psychologist explained how sleep affects memory and emotional balance.</div>
+            <div class="ex-zh">心理學家說明了睡眠如何影響記憶力與情緒平衡。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#15</span>
+          <span class="word-main" style="color:#6A1B9A;">publisher</span>
+          <span class="kk-text">[ˈpʌblɪʃɚ]</span>
+          <span class="pos-cn">n. 出版商、發行人</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">publish [ˈpʌblɪʃ] (v. 出版、發行)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The book publisher decided to print a second edition after strong sales.</div>
+            <div class="ex-zh">在銷量表現亮眼後，這家圖書出版商決定印刷第二版。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Independent publishers often take risks on creative new writers.</div>
+            <div class="ex-zh">獨立出版商常願意在有創意的作家身上冒險。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#16</span>
+          <span class="word-main" style="color:#C0392B;">refuge</span>
+          <span class="kk-text">[ˈrɛfjudʒ]</span>
+          <span class="pos-cn">n. 避難所、庇護</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">take refuge（尋求庇護）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Hikers took refuge inside a sturdy mountain cabin during the sudden storm.</div>
+            <div class="ex-zh">登山客在突如其來的暴風雨中，到堅固的山屋裡尋求庇護。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Libraries can be a peaceful refuge for anyone looking for quiet focus.</div>
+            <div class="ex-zh">對想尋找安靜專注空間的人來說，圖書館可以是平靜的庇護所。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#17</span>
+          <span class="word-main" style="color:#1565C0;">represent</span>
+          <span class="kk-text">[ˌrɛprɪˈzɛnt]</span>
+          <span class="pos-cn">v. 代表、描繪</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">representation [ˌrɛprɪzɛnˈteʃən] (n. 代表、描繪)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Each student council member represents a different class in the school.</div>
+            <div class="ex-zh">每位學生會成員都代表學校裡不同的班級。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. This warm orange color represents energy, warmth, and enthusiasm.</div>
+            <div class="ex-zh">這抹溫暖的橙色代表著活力、溫暖與熱情。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#18</span>
+          <span class="word-main" style="color:#2E7D32;">representative</span>
+          <span class="kk-text">[ˌrɛprɪˈzɛntətɪv]</span>
+          <span class="pos-cn">n. 代表、民意代表；adj. 有代表性的</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">represent [ˌrɛprɪˈzɛnt] (v. 代表)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. A representative from the local community spoke at the town hall meeting.</div>
+            <div class="ex-zh">一位地方社區代表在市政座談會上發了言。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. These test questions are representative of what appears on the final exam.</div>
+            <div class="ex-zh">這些考題具有代表性，反映了期末考會出現的題型。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#19</span>
+          <span class="word-main" style="color:#E65100;">researcher</span>
+          <span class="kk-text">[ˈrisɝtʃɚ]</span>
+          <span class="pos-cn">n. 研究員</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">research [ˈrisɝtʃ] (n./v. 研究)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Medical researchers are testing new ways to detect illnesses earlier.</div>
+            <div class="ex-zh">醫學研究員正在測試及早偵測疾病的新方法。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The researcher recorded every detail carefully in her lab notebook.</div>
+            <div class="ex-zh">這位研究員在實驗室筆記本中仔細記錄了每個細節。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#20</span>
+          <span class="word-main" style="color:#6A1B9A;">robber</span>
+          <span class="kk-text">[ˈrɑbɚ]</span>
+          <span class="pos-cn">n. 強盜</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">robbery [ˈrɑbərɪ] (n. 搶劫案)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Security cameras helped police track down the robbers within hours.</div>
+            <div class="ex-zh">監視器畫面協助警方在數小時內追查到這群強盜。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Stories about clever robbers often appear in classic detective novels.</div>
+            <div class="ex-zh">關於狡猾強盜的故事常出現在經典偵探小說中。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#21</span>
+          <span class="word-main" style="color:#C0392B;">scholar</span>
+          <span class="kk-text">[ˈskɑlɚ]</span>
+          <span class="pos-cn">n. 學者</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">scholarship [ˈskɑlɚˌʃɪp] (n. 獎學金、學問)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The scholar spent ten years translating ancient manuscripts into modern language.</div>
+            <div class="ex-zh">這位學者花了十年將古代手稿譯成現代語言。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Scholars from around the world met in Taipei for the cultural forum.</div>
+            <div class="ex-zh">來自世界各地的學者齊聚台北參加這場文化論壇。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#22</span>
+          <span class="word-main" style="color:#1565C0;">scientist</span>
+          <span class="kk-text">[ˈsaɪəntɪst]</span>
+          <span class="pos-cn">n. 科學家</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">scientific [ˌsaɪənˈtɪfɪk] (adj. 科學的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Environmental scientists monitor air and water quality across the region.</div>
+            <div class="ex-zh">環境科學家監測整個地區的空氣與水質。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Every scientist checks whether experimental results can be repeated reliably.</div>
+            <div class="ex-zh">每位科學家都會確認實驗結果是否能可靠地重複驗證。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#23</span>
+          <span class="word-main" style="color:#2E7D32;">scout</span>
+          <span class="kk-text">[skaʊt]</span>
+          <span class="pos-cn">n. 偵察兵、童軍；v. 偵察、物色</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">talent scout（星探）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The scouts set up tents near the ridge before dusk fell.</div>
+            <div class="ex-zh">童軍們在暮色降臨前於山脊附近搭好了帳篷。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. A music scout noticed her singing talent at a local street concert.</div>
+            <div class="ex-zh">一位音樂星探在當地的街頭演唱會上注意到了她的歌唱才華。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#24</span>
+          <span class="word-main" style="color:#E65100;">senior</span>
+          <span class="kk-text">[ˈsinjɚ]</span>
+          <span class="pos-cn">adj. 年長的、資深的；n. 高年級生、長輩</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">seniority [ˌsinˈjɔrətɪ] (n. 資歷、年資)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Senior students shared helpful study tips with the freshmen during orientation.</div>
+            <div class="ex-zh">高年級生在迎新活動中與新生分享實用的讀書技巧。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Our senior engineer reviewed the safety checklist before launch.</div>
+            <div class="ex-zh">我們資深的工程師在啟動前檢查了安全清單。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#25</span>
+          <span class="word-main" style="color:#6A1B9A;">settler</span>
+          <span class="kk-text">[ˈsɛtlɚ]</span>
+          <span class="pos-cn">n. 拓荒者、定居者</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">settle [ˈsɛtl] (v. 定居、解決)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Early settlers built wooden houses near the river where water was easy to reach.</div>
+            <div class="ex-zh">早期的定居者在靠近河邊、取水方便的地方建造了木屋。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Letters from settlers show how they adapted to changing seasons.</div>
+            <div class="ex-zh">定居者留下的書信顯示他們如何適應四季變化。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#26</span>
+          <span class="word-main" style="color:#C0392B;">shepherd</span>
+          <span class="kk-text">[ˈʃɛpɚd]</span>
+          <span class="pos-cn">n. 牧羊人；v. 帶領、照料</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">flock of sheep（羊群）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The shepherd led the flock across the green hillside in the cool morning air.</div>
+            <div class="ex-zh">牧羊人在涼爽的晨風中帶領羊群穿過翠綠的山坡。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. A loyal dog helped the shepherd keep the stray lambs together.</div>
+            <div class="ex-zh">一隻忠心的牧羊犬協助牧羊人把走散的小羊聚在一起。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#27</span>
+          <span class="word-main" style="color:#1565C0;">slave</span>
+          <span class="kk-text">[slev]</span>
+          <span class="pos-cn">n. 奴隸</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">slavery [ˈslevərɪ] (n. 奴隸制度)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. History classes examine how social reform movements worked to end slavery.</div>
+            <div class="ex-zh">歷史課探討社會改革運動如何努力終結奴隸制度。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Nobody wants to feel like a slave to constant notifications and screens.</div>
+            <div class="ex-zh">沒有人想感覺自己成了不斷跳出的通知與螢幕的奴隸。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#28</span>
+          <span class="word-main" style="color:#2E7D32;">spy</span>
+          <span class="kk-text">[spaɪ]</span>
+          <span class="pos-cn">n. 間諜；v. 刺探、窺視</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">espionage [ˈɛspɪəˌnɑʒ] (n. 間諜活動)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. In the movie, a secret spy uncovered a hidden message inside a book.</div>
+            <div class="ex-zh">電影裡，一名祕密間諜在一本書中發現了隱藏的訊息。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. We spied a red fox darting across the quiet trail at sunrise.</div>
+            <div class="ex-zh">日出時，我們瞥見一隻赤狐快速穿過寂靜的小徑。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#29</span>
+          <span class="word-main" style="color:#E65100;">surgeon</span>
+          <span class="kk-text">[ˈsɝdʒən]</span>
+          <span class="pos-cn">n. 外科醫生</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">surgery [ˈsɝdʒərɪ] (n. 外科手術)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The orthopedic surgeon explained how physical therapy helps recovery after knee surgery.</div>
+            <div class="ex-zh">骨科外科醫師說明了物理治療如何幫助膝蓋手術後的復原。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Surgeons rely on steady hands, focus, and teamwork in the operating room.</div>
+            <div class="ex-zh">外科醫師在手術室裡仰賴穩定的雙手、專注力與團隊合作。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#30</span>
+          <span class="word-main" style="color:#6A1B9A;">survivor</span>
+          <span class="kk-text">[sərˈvaɪvɚ]</span>
+          <span class="pos-cn">n. 倖存者</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">survive [sərˈvaɪv] (v. 倖存)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The earthquake survivor shared practical advice on preparing an emergency kit.</div>
+            <div class="ex-zh">這位地震倖存者分享了準備緊急避難包的實用建議。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Survivors of the long voyage spoke warmly about helping one another.</div>
+            <div class="ex-zh">這趟漫長航程的倖存者溫暖地談起彼此互相扶持的經過。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#31</span>
+          <span class="word-main" style="color:#C0392B;">tailor</span>
+          <span class="kk-text">[ˈtelɚ]</span>
+          <span class="pos-cn">n. 裁縫師；v. 量身訂做、調整</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">tailor-made（量身訂做的）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The tailor measured my shoulders carefully so the jacket would fit comfortably.</div>
+            <div class="ex-zh">裁縫師仔細量了我的肩膀尺寸，讓外套穿起來舒服合身。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Good teachers tailor their lessons to match students’ different learning paces.</div>
+            <div class="ex-zh">優秀的老師會依照學生不同的學習步調來調整課程。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#32</span>
+          <span class="word-main" style="color:#1565C0;">technician</span>
+          <span class="kk-text">[tɛkˈnɪʃən]</span>
+          <span class="pos-cn">n. 技師、技術員</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">technical [ˈtɛknɪkl] (adj. 技術的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. A lab technician calibrated the instruments before the morning experiments began.</div>
+            <div class="ex-zh">實驗室技術員在早上的實驗開始前校準了儀器。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The sound technician checked every microphone before the concert opened.</div>
+            <div class="ex-zh">音響技師在演唱會開場前逐一檢查了每支麥克風。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#33</span>
+          <span class="word-main" style="color:#2E7D32;">teenage</span>
+          <span class="kk-text">[ˈtinˌedʒ]</span>
+          <span class="pos-cn">adj. 青少年的</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">teenager [ˈtinˌedʒɚ] (n. 青少年)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Teenage readers often enjoy stories about friendship, courage, and growing up.</div>
+            <div class="ex-zh">青少年讀者通常喜歡關於友誼、勇氣與成長的故事。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Regular sleep is essential for teenage health and learning.</div>
+            <div class="ex-zh">規律的睡眠對青少年的健康與學習至關重要。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#34</span>
+          <span class="word-main" style="color:#E65100;">tourist</span>
+          <span class="kk-text">[ˈtʊrɪst]</span>
+          <span class="pos-cn">n. 觀光客</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">tourism [ˈtʊrɪzəm] (n. 觀光業)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Tourists stopped by the night market to taste local snacks and buy souvenirs.</div>
+            <div class="ex-zh">觀光客停留在夜市品嚐在地小吃並購買紀念品。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Clear signs in multiple languages help tourists navigate the city easily.</div>
+            <div class="ex-zh">多國語言的清楚標示能幫助觀光客輕鬆在城市中移動。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#35</span>
+          <span class="word-main" style="color:#6A1B9A;">trader</span>
+          <span class="kk-text">[ˈtredɚ]</span>
+          <span class="pos-cn">n. 商人、交易員</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">trade [tred] (n./v. 貿易、交易)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Long ago, traders carried silk, tea, and spices along busy overland routes.</div>
+            <div class="ex-zh">很久以前，商人們沿著繁忙的陸路運送絲綢、茶葉與香料。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The trader watched market charts closely before making a decision.</div>
+            <div class="ex-zh">交易員在做出決定前仔細觀察市場走勢圖。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#36</span>
+          <span class="word-main" style="color:#C0392B;">translate</span>
+          <span class="kk-text">[trænsˈlet]</span>
+          <span class="pos-cn">v. 翻譯</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">translation [trænsˈleʃən] (n. 翻譯、譯文)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Can you translate this short poem from Japanese into natural Traditional Chinese?</div>
+            <div class="ex-zh">你能把這首日文短詩翻譯成自然流暢的繁體中文嗎？</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Good ideas often translate well when explained with clear everyday examples.</div>
+            <div class="ex-zh">當用清楚的日常例子說明時，好點子往往能順利轉化並傳達。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#37</span>
+          <span class="word-main" style="color:#1565C0;">tutor</span>
+          <span class="kk-text">[ˈtjutɚ]</span>
+          <span class="pos-cn">n. 家教、導師；v. 輔導</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">tutorial [tjuˈtɔrɪəl] (n. 輔導課、教學指南)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Her math tutor helped her break tricky word problems into simple steps.</div>
+            <div class="ex-zh">她的數學家教幫她把棘手的應用題拆解成簡單的步驟。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Senior students often tutor younger classmates before midterm exams.</div>
+            <div class="ex-zh">期中考前，高年級同學常會輔導低年級的學弟妹。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#38</span>
+          <span class="word-main" style="color:#2E7D32;">twin</span>
+          <span class="kk-text">[twɪn]</span>
+          <span class="pos-cn">n. 雙胞胎之一；adj. 雙生的</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">identical twins（同卵雙胞胎）</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Even though they are twins, one loves painting while the other prefers running.</div>
+            <div class="ex-zh">雖然他們是雙胞胎，但一個人喜歡畫畫，另一個則喜歡跑步。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The town is famous for its twin bridges spanning the wide river.</div>
+            <div class="ex-zh">這個小鎮以橫跨寬闊河流的雙子橋聞名。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#39</span>
+          <span class="word-main" style="color:#E65100;">vacancy</span>
+          <span class="kk-text">[ˈvekənsɪ]</span>
+          <span class="pos-cn">n. 空缺、空房</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">vacant [ˈvekənt] (adj. 空缺的、空著的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The bookstore posted a part-time vacancy for weekend shifts.</div>
+            <div class="ex-zh">這家書店張貼了週末班的兼職職缺。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. We called ahead to check whether the hotel still had a vacancy for Friday.</div>
+            <div class="ex-zh">我們提前打電話確認飯店週五是否還有空房。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#40</span>
+          <span class="word-main" style="color:#6A1B9A;">vegetarian</span>
+          <span class="kk-text">[ˌvɛdʒəˈtɛrɪən]</span>
+          <span class="pos-cn">n. 素食者；adj. 素食的</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">vegetarianism [ˌvɛdʒəˈtɛrɪəˌnɪzəm] (n. 素食主義)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Our group picked a restaurant with plenty of tasty vegetarian dishes.</div>
+            <div class="ex-zh">我們這群人挑了一家有許多美味素食料理的餐廳。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Being a vegetarian does not mean missing out on rich flavors or protein.</div>
+            <div class="ex-zh">吃素並不代表會錯過豐富的味道或蛋白質。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#41</span>
+          <span class="word-main" style="color:#C0392B;">victim</span>
+          <span class="kk-text">[ˈvɪktɪm]</span>
+          <span class="pos-cn">n. 受害者、犧牲品</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">victimize [ˈvɪktəˌmaɪz] (v. 使受害、迫害)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Community workshops teach people how to avoid becoming victims of online scams.</div>
+            <div class="ex-zh">社區工作坊教導民眾如何避免成為網路詐騙的受害者。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Support groups offer comfort and practical help to victims of sudden accidents.</div>
+            <div class="ex-zh">互助團體為突發意外的受害者提供安慰與實際協助。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F7FBFF; border-color:#90CAF9;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#1565C0;">#42</span>
+          <span class="word-main" style="color:#1565C0;">volunteer</span>
+          <span class="kk-text">[ˌvɑlənˈtɪr]</span>
+          <span class="pos-cn">n. 志工、自願者；v. 自願</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">voluntary [ˈvɑlənˌtɛrɪ] (adj. 自願的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Volunteers spent Saturday morning cleaning up the beach and sorting recyclables.</div>
+            <div class="ex-zh">志工們週六上午花了時間清理海灘並分類回收物。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Several students volunteered to organize books for the school library.</div>
+            <div class="ex-zh">好幾位學生自願幫忙整理學校圖書館的書籍。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#F6FBF7; border-color:#A5D6A7;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#2E7D32;">#43</span>
+          <span class="word-main" style="color:#2E7D32;">voter</span>
+          <span class="kk-text">[ˈvotɚ]</span>
+          <span class="pos-cn">n. 選民</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">vote [vot] (n./v. 投票、選舉)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Informed voters compare candidates’ policies carefully before casting their ballots.</div>
+            <div class="ex-zh">有主見的選民在投票前會仔細比較候選人的政見。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Clear public debates help voters understand different viewpoints on local issues.</div>
+            <div class="ex-zh">清楚的公開辯論能幫助選民理解地方議題上的不同觀點。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFF9F4; border-color:#FFCC80;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#E65100;">#44</span>
+          <span class="word-main" style="color:#E65100;">witch</span>
+          <span class="kk-text">[wɪtʃ]</span>
+          <span class="pos-cn">n. 女巫</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">witchcraft [ˈwɪtʃˌkræft] (n. 巫術)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. In the autumn story, a kind witch brewed tea from mountain herbs.</div>
+            <div class="ex-zh">在這個秋天的故事裡，一位善良的女巫用山中香草煮茶。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. Children dressed up as witches and wizards for the neighborhood festival.</div>
+            <div class="ex-zh">孩子們在社區節慶上打扮成女巫與巫師。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FAF5FF; border-color:#CE93D8;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#6A1B9A;">#45</span>
+          <span class="word-main" style="color:#6A1B9A;">wizard</span>
+          <span class="kk-text">[ˈwɪzɚd]</span>
+          <span class="pos-cn">n. 巫師、奇才</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">wizardry [ˈwɪzɚdrɪ] (n. 魔法、高超技巧)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. Everyone calls him a spreadsheet wizard because he organizes data in seconds.</div>
+            <div class="ex-zh">大家都稱他是試算表奇才，因為他幾秒鐘就能把資料整理好。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The young wizard in the novel practiced spells beside a glowing lantern.</div>
+            <div class="ex-zh">小說裡的年輕巫師在發光的燈籠旁練習咒語。</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="vocab-card" style="background-color:#FFFDF9; border-color:#E6A89C;">
+        <div class="vocab-top">
+          <span class="num-tag" style="color:#C0392B;">#46</span>
+          <span class="word-main" style="color:#C0392B;">youngster</span>
+          <span class="kk-text">[ˈjʌŋstɚ]</span>
+          <span class="pos-cn">n. 年輕人、小孩</span>
+        </div>
+        <div class="deriv-row">
+          <span class="deriv-badge">衍生詞／慣用語</span>
+          <span class="deriv-text">young [jʌŋ] (adj. 年輕的)</span>
+        </div>
+        <div class="ex-block">
+          <div class="ex-line">
+            <div class="ex-en">1. The community park fills with energetic youngsters playing basketball after school.</div>
+            <div class="ex-zh">放學後，社區公園裡擠滿了打籃球的活力年輕人。</div>
+          </div>
+          <div class="ex-line">
+            <div class="ex-en">2. The coach praised the youngsters for listening carefully and practicing hard.</div>
+            <div class="ex-zh">教練稱讚這群年輕人仔細聆聽並努力練習。</div>
+          </div>
+        </div>
+      </article>
+    
+  </section>
+
+  <section id="story-section">
+    <h2 class="sec-banner banner-purple">二、全字彙整合短文（收錄全部 46 個單字）</h2>
+    <div class="story-box">
+      <h3 class="story-heading">英文短文（重點單字以紅色粗體標示）</h3>
+      <p class="story-p">At a sunny town festival, a <strong>tourist</strong> and a <strong>youngster</strong> took seats beside a <strong>twin</strong> pair of <strong>teenage</strong> <strong>volunteers</strong> who were handing out programs to every <strong>passenger</strong> stepping off the shuttle bus. Nearby, a <strong>philosopher</strong> and a <strong>scholar</strong> chatted with a <strong>physicist</strong> and a <strong>scientist</strong> about how early <strong>settlers</strong> and <strong>pioneers</strong> once found <strong>refuge</strong> in the hills, while a <strong>shepherd</strong> guided a calm flock along the edge of the meadow. A <strong>photographer</strong> snapped candid portraits as a <strong>tailor</strong> adjusted a costume, a <strong>plumber</strong> checked a festival water station, and a <strong>technician</strong> tested the sound gear.</p><p class="story-p">Across the square, a <strong>producer</strong> and a <strong>publisher</strong> talked with a <strong>professor</strong> and a <strong>researcher</strong> who would soon <strong>translate</strong> a book on human choices. A <strong>psychologist</strong> spoke with a <strong>physician</strong> and a <strong>surgeon</strong> about helping a flood <strong>survivor</strong> and a scam <strong>victim</strong> recover, noting that a <strong>peer</strong> and a <strong>tutor</strong> can make a real difference. Meanwhile, a <strong>vegetarian</strong> food stand welcomed hungry <strong>voters</strong> and a <strong>trader</strong> who came to <strong>represent</strong> a local <strong>representative</strong> group, reminding <strong>seniors</strong> and younger guests alike that honest work—whether in a creative <strong>profession</strong> or as a dedicated <strong>professional</strong>—beats acting like a <strong>robber</strong>, a <strong>slave</strong> to trends, or a sneaky <strong>spy</strong>.</p><p class="story-p">At dusk, a <strong>pilot</strong> flew overhead while a <strong>scout</strong> lit lanterns near the stage, where performers dressed as a playful <strong>witch</strong> and a clever <strong>wizard</strong> delighted the crowd. As the evening wound down, everyone noticed a single <strong>vacancy</strong> on the bulletin board for tomorrow’s helper team—and plenty of warm smiles all around.</p>
+      <hr class="divider">
+      <h3 class="story-heading">繁體中文翻譯</h3>
+      <p class="story-p">在陽光燦爛的小鎮嘉年華上，一位觀光客與一位年輕人坐在雙胞胎般的青少年志工身旁，這群志工正把節目單發給每一位走下接駁車的乘客。不遠處，一位哲學家與一位學者正和物理學家、科學家聊著早期的定居者與先驅者過去如何在山丘尋找庇護，同時一位牧羊人引領著平靜的羊群沿著草地邊緣前行。一位攝影師拍下自然生動的照片，此時裁縫師正調整戲服，水管工檢查著嘉年華的供水站，而技術員正在測試音響設備。</p><p class="story-p">在廣場另一側，製作人與出版商正和教授、研究員交談，他們不久後將把一本關於人類抉擇的書翻譯出來。心理學家與內科醫師、外科醫師談論如何協助水災倖存者與詐騙受害者復原，並指出同儕與家教都能帶來實質的幫助。與此同時，素食攤位迎來了飢腸轆轆的選民，還有一位前來代表某個代表性團體的商人，提醒長輩與年輕賓客：無論身處充滿創意的職業，或成為一位盡責的專業人員，踏實做事都勝過當個強盜、潮流的奴隸或鬼鬼祟祟的間諜。</p><p class="story-p">黃昏時分，飛行員從上空飛過，童軍在舞台旁點亮燈籠，扮成俏皮女巫與機智巫師的表演者逗得全場歡笑。夜幕漸深時，眾人注意到佈告欄上明天幫手團隊還留著一個空缺——而四周盡是溫暖的笑容。</p>
+    </div>
+  </section>
+
+  <div class="top-link-wrap">
+    <a href="#top" class="top-btn">⬆ 回到頁面頂端</a>
   </div>
 </div>
-
-<div class="gc">
-  <div class="glabel">文法重點 2 ｜ 段考 Q26 / 學測文意選填 — 因果連接詞精準搭配</div>
-  <div class="gtitle">due to / owing to / because of ＋ 名詞 vs. as a result / therefore ＋ 句子</div>
-  <div class="gbody">
-    <div class="pattern">
-      【說原因】due to / owing to / because of + <b>名詞（片語）</b><br>
-      【說結果】as a result / therefore / consequently + <b>完整句子</b>
-    </div>
-    <p>⚠️ <b>due to</b> 和 <b>because of</b> 後面只能接<b>名詞片語</b>，不能直接接子句（不能接 due to + S + V）。</p>
-    <div class="gex"><div class="en"><b>Due to</b> climate change, many <b>species</b> are losing their <b>habitats</b>.</div><div class="zh">由於氣候變化，許多物種正在失去牠們的棲息地。</div></div>
-    <div class="gex"><div class="en">The soil was <b>contaminated</b>; <b>as a result</b>, the crops failed completely.</div><div class="zh">土壤受到污染；因此，農作物完全歉收。</div></div>
-    <div class="gex"><div class="en">Water became <b>scarce owing to</b> the prolonged drought; <b>therefore</b>, the government issued warnings.</div><div class="zh">由於長期乾旱，水資源變得稀缺；因此，政府發出了警告。</div></div>
-  </div>
-</div>
-
-<div class="gc">
-  <div class="glabel">文法重點 3 ｜ 學測文意選填 — 否定倒裝句（加強語氣）</div>
-  <div class="gtitle">以否定副詞開頭，主詞與助動詞要倒裝</div>
-  <div class="gbody">
-    <p>當句首是 <b>Never / Seldom / Not only / Not until / Hardly</b> 等否定詞時，後面主詞與助動詞必須倒裝，比普通語序更有強調效果，在學測閱讀中常出現。</p>
-    <div class="pattern">
-      <b>Never</b> + have/has/had + S + pp ...<br>
-      <b>Not only</b> + 助動詞 + S + V ..., <b>but also</b> ...
-    </div>
-    <div class="gex"><div class="en"><b>Never have</b> scientists seen such rapid <b>habitat</b> loss in recorded history.</div><div class="zh">科學家在有記錄的歷史中從未見過如此迅速的棲息地喪失。</div></div>
-    <div class="gex"><div class="en"><b>Not only does</b> deforestation destroy animal <b>habitats</b>, but it also releases huge amounts of carbon dioxide.</div><div class="zh">砍伐森林不僅摧毀動物棲息地，還會釋放大量二氧化碳。</div></div>
-    <div class="gex"><div class="en"><b>Seldom do</b> people realize how much clean water they <b>waste</b> every single day.</div><div class="zh">人們很少意識到他們每天浪費了多少乾淨的水。</div></div>
-  </div>
-</div>
-
-<!-- ══ READING ══ -->
-<div class="sec-title">📖 Part 3｜閱讀測驗</div>
-<div class="rbox">
-  <div class="rmeta">
-    <span>主題：Environment &amp; Nature</span><span>約 114 字</span><span>難度：高中</span>
-  </div>
-  <p style="font-weight:700;font-size:1.05rem;margin-bottom:10px;">The Silent Forest</p>
-  <div class="rtext">
-    Every year, millions of hectares of forest disappear. Trees are cut down for farmland, timber, and urban development, leaving many <span class="hl">species</span> without a <span class="hl">habitat</span>. Forests do far more than provide homes for wildlife — they <span class="hl">absorb</span> carbon dioxide, regulate rainfall, and <span class="hl">sustain</span> local water supplies. When forests are lost, water becomes <span class="hl">scarce</span>, soils erode, and the <span class="hl">landscape</span> turns barren.
-    <br><br>
-    Many nations have pledged to protect their remaining forests, yet illegal logging continues. Scientists warn that without serious action, some of the world's most critical ecosystems could collapse within decades. The good news is that forests can recover if given the chance. Communities that <span class="hl">adapt</span> their farming practices and reduce their dependence on forest <span class="hl">resources</span> are helping to reverse the damage — one tree at a time.
-  </div>
-
-  <!-- Q1 -->
-  <div class="rq">
-    <span class="qn">1.</span>What is the main idea of this passage?
-    <div class="rchoices">
-      <span>(A) Forests should be cut for farmland.</span>
-      <span>(B) Forests provide benefits but are being rapidly destroyed.</span>
-      <span>(C) Tourism is the best way to fund conservation.</span>
-      <span>(D) Animals easily adapt to life outside forests.</span>
-    </div>
-    <details class="rqa"><summary><span class="rarrow">▶</span> 查看答案</summary>
-    <div class="rans"><strong>✔ 正解：(B)</strong><br>全文強調森林的多重功能（absorb CO₂ / sustain water / habitat for species）以及正遭受破壞的現況，並提出解決方向。(A)(C)(D) 均非文章重點。</div></details>
-  </div>
-
-  <!-- Q2 -->
-  <div class="rq">
-    <span class="qn">2.</span>According to the passage, which action helps reverse forest damage?
-    <div class="rchoices">
-      <span>(A) Logging more trees for profit</span>
-      <span>(B) Halting all tourism in forest areas</span>
-      <span>(C) Communities adapting their farming and reducing resource use</span>
-      <span>(D) Planting trees only in urban areas</span>
-    </div>
-    <details class="rqa"><summary><span class="rarrow">▶</span> 查看答案</summary>
-    <div class="rans"><strong>✔ 正解：(C)</strong><br>末段明確說："Communities that <b>adapt</b> their farming practices and reduce their dependence on forest <b>resources</b> are helping to reverse the damage." 直接對應 (C)。</div></details>
-  </div>
-
-  <!-- Q3 -->
-  <div class="rq">
-    <span class="qn">3.</span>The word "scarce" in the passage is closest in meaning to:
-    <div class="rchoices">
-      <span>(A) extremely cold</span>
-      <span>(B) in short supply</span>
-      <span>(C) heavily polluted</span>
-      <span>(D) easily found</span>
-    </div>
-    <details class="rqa"><summary><span class="rarrow">▶</span> 查看答案</summary>
-    <div class="rans"><strong>✔ 正解：(B)</strong><br>scarce = 「供應不足、稀少」→ closest to "in short supply"。(D) 是反義；(C) 是 contaminated 的意思，注意不要混淆。</div></details>
-  </div>
-</div>
-
-<!-- ══ MCQ ══ -->
-<div class="sec-title">✅ Part 4｜單字選擇複習</div>
-<div class="qwrap">
-  <div class="qq"><span class="qnum">1.</span>The area's soil had been ________ by chemicals from the nearby factory, making it unsafe for farming.<div class="qch"><span>(A) adapted</span><span>(B) contaminated</span><span>(C) absorbed</span><span>(D) sustained</span></div></div>
-  <div class="qq"><span class="qnum">2.</span>Fresh water is becoming increasingly ________ in desert regions where rainfall is low.<div class="qch"><span>(A) scarce</span><span>(B) diverse</span><span>(C) efficient</span><span>(D) ancient</span></div></div>
-  <div class="qq"><span class="qnum">3.</span>The destruction of forests has reduced the ________ available for tigers and other large mammals.<div class="qch"><span>(A) landscape</span><span>(B) climate</span><span>(C) habitat</span><span>(D) resource</span></div></div>
-  <div class="qq"><span class="qnum">4.</span>Plants ________ sunlight to produce energy through the process of photosynthesis.<div class="qch"><span>(A) sustain</span><span>(B) absorb</span><span>(C) adapt</span><span>(D) disrupt</span></div></div>
-  <div class="qq"><span class="qnum">5.</span>Over time, animals must ________ to their changing environment if they are to survive.<div class="qch"><span>(A) contaminate</span><span>(B) contribute</span><span>(C) adopt</span><span>(D) adapt</span></div></div>
-  <details class="qrev">
-    <summary><span>📋 點此查看答案 &amp; 解析｜手機版請調正</span><span class="qarrow">⌄</span></summary>
-    <div class="rbody">
-      <div class="arow"><span class="anum">1.</span><span class="akey">(B)</span><span class="aex">contaminated — be contaminated by... 被化學品污染，是固定用法。</span></div>
-      <div class="arow"><span class="anum">2.</span><span class="akey">(A)</span><span class="aex">scarce — 沙漠地區降雨少，水資源「稀缺」。</span></div>
-      <div class="arow"><span class="anum">3.</span><span class="akey">(C)</span><span class="aex">habitat — 森林破壞讓動物失去「棲息地」。landscape 是景觀，意思不符。</span></div>
-      <div class="arow"><span class="anum">4.</span><span class="akey">(B)</span><span class="aex">absorb — 植物「吸收」陽光進行光合作用，absorb sunlight 是固定搭配。</span></div>
-      <div class="arow"><span class="anum">5.</span><span class="akey">(D)</span><span class="aex">adapt — adapt to their environment「適應環境」。注意 (C) adopt「採用、收養」不接 to，完全不同！</span></div>
-    </div>
-  </details>
-</div>
-
-</div>
-<footer>Alice 英文單字本 Day 4 ｜ Environment &amp; Nature 🌿 ｜ 僅供個人教學使用</footer>
 </body>
 </html>
